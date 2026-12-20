@@ -41,8 +41,8 @@ object Prefs {
     fun getBool(c: Context, k: String, d: Boolean): Boolean = sp(c).getBoolean(k, d)
     fun putBool(c: Context, k: String, v: Boolean) { sp(c).edit().putBoolean(k, v).apply() }
 
-    fun getStringSet(c: Context, k: String): Set<String> =
-        sp(c).getStringSet(k, emptySet()) ?: emptySet()
+    fun getStringSet(c: Context, k: String, def: Set<String> = emptySet()): Set<String> =
+    sp(c).getStringSet(k, def) ?: def
 
     fun putStringSet(c: Context, k: String, v: Set<String>) {
         sp(c).edit().putStringSet(k, v).apply()
