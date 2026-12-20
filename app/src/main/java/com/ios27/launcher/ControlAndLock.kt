@@ -226,7 +226,7 @@ class LockScreenActivity : ComponentActivity() {
             ) {
                 // Wallpaper
                 Canvas(Modifier.fillMaxSize()) {
-                    WallpaperEngine.drawGradient(canvas.nativeCanvas, size.width, size.height, wpId)
+    WallpaperEngine.drawGradient(drawContext.canvas.nativeCanvas, size.width, size.height, wpId)
                 }
                 // Dark top/bottom vignette for readability
                 Box(
