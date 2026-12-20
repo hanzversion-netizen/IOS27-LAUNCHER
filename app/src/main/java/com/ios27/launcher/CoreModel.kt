@@ -323,7 +323,7 @@ object IconEngine {
 
         // Thin glossy border
         val border = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-            style = Paint.Style.STROKE
+            this.style = Paint.Style.STROKE
             strokeWidth = sizePx * 0.025f
             color = 0x55FFFFFF
         }
@@ -352,7 +352,7 @@ object IconEngine {
         canvas.restore()
 
         val border = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-            style = Paint.Style.STROKE
+            this.style = Paint.Style.STROKE
             strokeWidth = sizePx * 0.025f
             color = 0x40FFFFFF
         }
@@ -421,11 +421,11 @@ object IconEngine {
         val cy = size / 2f
         val white = Paint(Paint.ANTI_ALIAS_FLAG).apply {
             color = 0xFFFFFFFF.toInt()
-            style = Paint.Style.FILL
+            this.style = Paint.Style.FILL
         }
         val stroke = Paint(Paint.ANTI_ALIAS_FLAG).apply {
             color = 0xFFFFFFFF.toInt()
-            style = Paint.Style.STROKE
+            this.style = Paint.Style.STROKE
             strokeWidth = size * 0.075f
             strokeCap = Paint.Cap.ROUND
             strokeJoin = Paint.Join.ROUND
