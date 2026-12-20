@@ -484,7 +484,7 @@ object IconEngine {
                 canvas.drawLine(cx - r * 0.1f, cy - r * 0.65f, cx + r * 0.7f, cy - r * 0.85f, stroke)
             }
             s.contains("photo") || s.contains("gallery") -> {
-                val cols = listOf(0xFFFFCC00, 0xFFFF9500, 0xFFFF3B30, 0xFFAF52DE, 0xFF007AFF, 0xFF34C759)
+                 val cols = listOf(0xFFFFCC00.toInt(), 0xFFFF9500.toInt(), 0xFFFF3B30.toInt(), 0xFFAF52DE.toInt(), 0xFF007AFF.toInt(), 0xFF34C759.toInt())
                 val p = Paint(Paint.ANTI_ALIAS_FLAG)
                 for (i in 0 until 6) {
                     val a = Math.toRadians((i * 60).toDouble())
